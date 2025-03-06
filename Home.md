@@ -25,7 +25,7 @@ _**Code** David García_
 
 * [General Analysis](https://github.com/pauot16/projecte1/wiki/General-Analysis)
 
-* Design
+* [Design](https://github.com/pauot16/projecte1/wiki/Design)
 
 * UI
 
