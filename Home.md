@@ -31,7 +31,7 @@ _**Code** David García_
 
 * [Audio](https://github.com/pauot16/projecte1/wiki/Audio)
 
-* Art
+* [Art](https://github.com/pauot16/projecte1/wiki/Art)
 
 # Refernces
 
