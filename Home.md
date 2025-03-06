@@ -16,7 +16,7 @@ _**Management**_ _Paula Trigo_
 * Github: 
 
 _**Art/Design** Pau Gallego_
-* Github: 
+* Github: [pauot16](https://github.com/pauot16)
 
 _**Code** David García_
 * Github:
