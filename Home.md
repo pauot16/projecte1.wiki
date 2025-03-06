@@ -27,7 +27,7 @@ _**Code** David García_
 
 * [Design](https://github.com/pauot16/projecte1/wiki/Design)
 
-* UI
+* [UI](https://github.com/pauot16/projecte1/wiki/UI)
 
 * Audio
 
