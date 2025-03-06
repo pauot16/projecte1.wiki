@@ -7,8 +7,8 @@
 
 # HUD analysis
 
-# Sprites
-* ## Typos
-* ## Buttons
-* ## Bars
-* ## Icons
+## Sprites (UI)
+* ### Typos
+* ### Buttons
+* ### Bars
+* ### Icons
