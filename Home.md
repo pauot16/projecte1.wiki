@@ -29,12 +29,9 @@ _**Code** David García_
 
 * [UI](https://github.com/pauot16/projecte1/wiki/UI)
 
-* Audio
+* [Audio](https://github.com/pauot16/projecte1/wiki/Audio)
 
 * Art
-
-* Nuestro proyecto
-
 
 # Refernces
 
