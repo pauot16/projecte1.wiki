@@ -1,4 +1,3 @@
-# Design
 (foto)
 
 # Narrative Structure
