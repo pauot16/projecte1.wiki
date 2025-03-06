@@ -1,4 +1,3 @@
-# General Analysis
 ![](https://jogoveio.com.br/wp-content/uploads/2019/04/super-mario-bros-nes.png)
 
 # Genre
