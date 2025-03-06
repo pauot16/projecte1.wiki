@@ -23,7 +23,7 @@ _**Code** David García_
 
 # Index
 
-* General Analysis
+* [General Analysis](https://github.com/pauot16/projecte1/wiki/General-Analysis)
 
 * Design
 
