@@ -5,9 +5,31 @@
 # Game Description
 ***
 
-Texto
+(texto)
 
 # Members
 ***
 
-más texto
+Management
+
+Art/Design
+
+(texto)
+
+# Index
+***
+
+* [General Analysis](https://github.com/pauot16/projecte1/wiki/_new)
+
+* [Design](https://github.com/pauot16/projecte1/wiki/_new)
+
+* [UI](https://github.com/pauot16/projecte1/wiki/_new)
+
+* [Art](https://github.com/pauot16/projecte1/wiki/_new)
+
+* (nuestro proyecto)
+
+
+# Refernces
+***
+
