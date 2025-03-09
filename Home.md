@@ -33,5 +33,7 @@ _**Code** David García_
 
 * [Art](https://github.com/pauot16/projecte1/wiki/Art)
 
-# Refernces
+# References
+
+https://www.mariouniverse.com/sprites-nes-smb/
 
