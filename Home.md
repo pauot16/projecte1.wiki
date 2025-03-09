@@ -19,7 +19,7 @@ _**Art/Design** Pau Gallego_
 * Github: [pauot16](https://github.com/pauot16)
 
 _**Code** David García_
-* Github: chamardo
+* Github: [chamardo](https://github.com/chamardo)
 
 # Index
 
