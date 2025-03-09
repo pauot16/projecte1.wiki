@@ -1,4 +1,4 @@
-(foto)
+![](https://upload.wikimedia.org/wikipedia/en/0/03/Super_Mario_Bros._box.png)
 
 # Narrative Structure
 
