@@ -34,6 +34,8 @@ _**Code**: David García_
 * [Art](https://github.com/pauot16/projecte1/wiki/Art)
 
 # References
+https://www.mariouniverse.com/sprites-nes-smb/ \
+https://bibbob.gumroad.com/l/SuperMarioBrosNES-PixelTilesMap \
+https://es.wikipedia.org/wiki/Super_Mario_Bros.
 
-https://www.mariouniverse.com/sprites-nes-smb/
 
