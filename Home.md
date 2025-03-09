@@ -12,13 +12,13 @@ Super Mario Bros is an horizontal 2D Platform where you control the displacement
 
 # Members
 
-_**Management**_ _Paula Trigo_
+_**Management**:_ _Paula Trigo_
 * Github: [paula-trigo](https://github.com/paula-trigo)
 
-_**Art/Design** Pau Gallego_
+_**Art/Design**: Pau Gallego_
 * Github: [pauot16](https://github.com/pauot16)
 
-_**Code** David García_
+_**Code**: David García_
 * Github: [chamardo](https://github.com/chamardo)
 
 # Index
