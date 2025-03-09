@@ -8,12 +8,12 @@ __Super Mario Bros Logo__
 
 # Game Description
 
-(texto)
+Super Mario Bros is an horizontal 2D Platform where you control the displacement of the character but with the inconvenient that once the camera scrolls right you won't be able to go back in the level. In Mario's adventure you will have to save the princess Peach from Bowser's hands facing enemies, obstacles, and hidden secrets. The gameplay is iconic, featuring power-ups like the Super Mushroom, Fire Flower, and Starman, which help Mario defeat enemies and progress through the levels. 
 
 # Members
 
 _**Management**_ _Paula Trigo_
-* Github: 
+* Github: [paula-trigo](https://github.com/paula-trigo)
 
 _**Art/Design** Pau Gallego_
 * Github: [pauot16](https://github.com/pauot16)
