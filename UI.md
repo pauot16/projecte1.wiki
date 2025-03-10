@@ -27,9 +27,3 @@ This interface will be shown right after the player is killed during the playthr
 ![](https://github.com/pauot16/my-photos/blob/main/Inicio%20nivel.png)
 
 Super Mario Bros. ' level start screen is shown in this picture. (NES). Displayed at the top are the player's score, coin count, world (1-1) and time indicator ("TIME"); the background is black. The center shows the level ready to start in the text "WORLD 1-1". A small Mario sprite next to "×3" illustrates the player's remaining lives underneath. Appearing before the level starts, this screen gives the player a short time to prepare for play.
-
-## Sprites (UI)
-* ### Typos
-* ### Buttons
-* ### Bars
-* ### Icons
