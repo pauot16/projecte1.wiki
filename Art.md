@@ -8,38 +8,24 @@ The concept art of Super Mario Bros for the NES reflects the game’s early deve
 Mario is the main character of the game who we control.
 ![](https://github.com/pauot16/my-photos/blob/main/mario%20caminando.png)
 
-### **Goomba sprite**
-Gomba is one of Bowser's soldier
+|Name|Description|Sprite|
+|----|-----------|------|
+|_Goomba_|Gomba is one of Bowser's soldier|![](https://github.com/pauot16/my-photos/blob/main/Goomba%20grande_PNG.png)|
+|||![](https://github.com/pauot16/my-photos/blob/main/Goomba_Camina1%20PNG.png)|
+|||![](https://github.com/pauot16/my-photos/blob/main/Goomba_Camina_2%20PNG.png)|
+|||![](https://github.com/pauot16/my-photos/blob/main/Goomba_Chafao%20PNG.png)|
+|_Koopa_|Koopa is another Bowser's soldier whuch hides in his shell|![](https://github.com/pauot16/my-photos/blob/main/Koopa%20grande%20PNG.png)|
+|||![](https://github.com/pauot16/my-photos/blob/main/Koopa_Camina2%20PNG.png)|
+|||![](https://github.com/pauot16/my-photos/blob/main/Caparazon%20PNG.png)|
+|_Mushroom_|A power-up that makes you grow|![](https://github.com/pauot16/my-photos/blob/main/Seta%20grande%20PNG.png)|
+|_Fire plant_|A power-up that makes you throw fire balls|![](https://github.com/pauot16/my-photos/blob/main/Planta%20grande%20PNG.png)|
+|_Star_|A power-up which makes you invencible|![](https://github.com/pauot16/my-photos/blob/main/Estrella%20grande%20PNG.png)|
 
-![](https://github.com/pauot16/my-photos/blob/main/Goomba%20grande_.png)
-![](https://github.com/pauot16/my-photos/blob/main/Goomba_Camina1.png)
-![](https://github.com/pauot16/my-photos/blob/main/Goomba_Camina_2.png)
-
-### **Koopa sprite**
-Koopa is another Bowser's soldier whuch hides in his shell
-
-![](https://github.com/pauot16/my-photos/blob/main/Koopa%20grande.png)
-![](https://github.com/pauot16/my-photos/blob/main/Koopa_Camina2.png)
-
-### **Mushroom sprite**
-A power-up that makes you grow
-
-![](https://github.com/pauot16/my-photos/blob/main/Seta%20grande.png)
-
-### **Fire plant sprite**
-A power-up that makes you throw fire balls
-
-![](https://github.com/pauot16/my-photos/blob/main/Planta%20grande.png)
-
-### **Star sprite**
-A power-up which makes you invencible
-
-![](https://github.com/pauot16/my-photos/blob/main/Estrella%20grande.png)
 
 
 
 # Level art
-![](https://github.com/pauot16/my-photos/blob/main/Mario%20Tales%20Source%20Recorte%202.png)
+![](https://github.com/pauot16/my-photos/blob/main/Mario%20Tales%20Source%20Recortado.png)
 
 ## Credits
 Mario sprites made by Mario Inc., \
