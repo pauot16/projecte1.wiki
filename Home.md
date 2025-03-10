@@ -1,5 +1,5 @@
 # Jamogames Project 1: Super Mario Bros
-(logotipo grupo)
+![](https://github.com/pauot16/my-photos/blob/main/Jamogames.png)
 
 # Game Title
 ![Super Mario Bros Logo](https://upload.wikimedia.org/wikipedia/commons/2/2b/Super_Mario_Bros._Logo.svg)
