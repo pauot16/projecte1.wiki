@@ -36,6 +36,9 @@ _**Code**: David García_
 # References
 https://www.mariouniverse.com/sprites-nes-smb/ \
 https://bibbob.gumroad.com/l/SuperMarioBrosNES-PixelTilesMap \
-https://es.wikipedia.org/wiki/Super_Mario_Bros.
+https://es.wikipedia.org/wiki/Super_Mario_Bros.\
+https://blog.trescomatres.com/recursos/recursos-creacion-juegos/?utm_source=chatgpt.com\
+https://codeandplay.net/recursos-esenciales-para-el-desarrollo-de-videojuegos-indie/?utm_source=chatgpt.com\
+
 
 
