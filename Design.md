@@ -22,12 +22,15 @@ Sprite sheet of the whole 1-1 level of Super Mario Bros NES (Assets)
 
 Super Mario Bros. (NES) is a side-scrolling platformer where players control Mario (or Luigi in two-player mode) through various levels filled with obstacles, enemies, and hidden secrets. The goal is to traverse the Mushroom Kingdom, defeat Bowser, and rescue Princess Peach. Players jump across platforms, break blocks, collect power-ups like Super Mushrooms and Fire Flowers, and defeat Goombas, Koopa Troopas, and other enemies. The game features warp zones, secret areas, and a timer that adds urgency to each level.
 
-# Controls
+# Original Controls
 
-D-Pad: Moves Mario left or right. Pressing down crouches (only as Super or Fire Mario).
-A Button: Jumps. Holding it longer makes Mario jump higher.
-B Button: Runs when held and also shoots fireballs if Mario has a Fire Flower.
-Start: Pauses the game.
-Select: Used only in the main menu to choose between single-player or two-player mode.
+**D-Pad**: Moves Mario left or right. Pressing down crouches (only as Super or Fire Mario).\
+**A Button**: Jumps. Holding it longer makes Mario jump higher.\
+**B Button**: Runs when held and also shoots fireballs if Mario has a Fire Flower.\
+**Start**: Pauses the game.\
+**Select**: Used only in the main menu to choose between single-player or two-player mode.
 
 ![](https://www.atari2600land.com/smb1/smassmb2.jpg)
+
+# Our Controls
+
