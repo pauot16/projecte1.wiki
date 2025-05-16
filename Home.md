@@ -1,10 +1,10 @@
-# Jamogames Project 1: Super Mario Bros
+# Jamogames Project 1: Super Mariano Bros
 //jamogames logo
 
 # Game Title
 //logo
 
-__Super Mario Bros Logo__
+__Super Mariano Bros Logo__
 
 # Game Description
 
