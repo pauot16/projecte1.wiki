@@ -1,8 +1,8 @@
 # Jamogames Project 1: Super Mario Bros
-![](https://github.com/pauot16/my-photos/blob/main/Jamogames.png)
+//jamogames logo
 
 # Game Title
-![Super Mario Bros Logo](https://upload.wikimedia.org/wikipedia/commons/2/2b/Super_Mario_Bros._Logo.svg)
+//logo
 
 __Super Mario Bros Logo__
 
@@ -12,14 +12,16 @@ Super Mario Bros is an horizontal 2D Platform where you control the displacement
 
 # Members
 
-_**Management**:_ _Paula Trigo_
-* Github: [paula-trigo](https://github.com/paula-trigo)
-
-_**Art/Design**: Pau Gallego_
-* Github: [pauot16](https://github.com/pauot16)
-
+_**Design**:_ _Paula Trigo_
+* Github: [paula-trigo](https://github.com/paula-trigo) \
+_**Management/Art**: Pau Gallego_
+* Github: [pauot16](https://github.com/pauot16) \
 _**Code**: David García_
-* Github: [chamardo](https://github.com/chamardo)
+* Github: [chamardo](https://github.com/chamardo) \
+_**Code**: Biel Cadenas_
+* Github: [Cadebene](https://github.com/Cadebene) 
+
+
 
 # Index
 
