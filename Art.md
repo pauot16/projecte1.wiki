@@ -4,22 +4,17 @@
 The concept art of Super Mario Bros for the NES reflects the game’s early development and the limitations of 8-bit graphics while maintaining a colorful and whimsical style. The concept art was not as detailed as modern games, but it set the foundation for Mario’s timeless visual identity. The hand-drawn sketches from early development helped translate ideas into the NES’s 8-bit graphical style, ensuring a playful, imaginative world that continues to evolve today.
 
 # Sprites
-### **Mario sprites** 
-Mario is the main character of the game who we control.
-![](https://github.com/pauot16/my-photos/blob/main/mario%20caminando.png)
 
-|Name|Description|Sprite|
-|----|-----------|------|
-|_Goomba_|Gomba is one of Bowser's soldier|![](https://github.com/pauot16/my-photos/blob/main/Goomba%20grande_PNG.png)|
-|||![](https://github.com/pauot16/my-photos/blob/main/Goomba_Camina1%20PNG.png)|
-|||![](https://github.com/pauot16/my-photos/blob/main/Goomba_Camina_2%20PNG.png)|
-|||![](https://github.com/pauot16/my-photos/blob/main/Goomba_Chafao%20PNG.png)|
-|_Koopa_|Koopa is another Bowser's soldier whuch hides in his shell|![](https://github.com/pauot16/my-photos/blob/main/Koopa%20grande%20PNG.png)|
-|||![](https://github.com/pauot16/my-photos/blob/main/Koopa_Camina2%20PNG.png)|
-|||![](https://github.com/pauot16/my-photos/blob/main/Caparazon%20PNG.png)|
-|_Mushroom_|A power-up that makes you grow|![](https://github.com/pauot16/my-photos/blob/main/Seta%20grande%20PNG.png)|
-|_Fire plant_|A power-up that makes you throw fire balls|![](https://github.com/pauot16/my-photos/blob/main/Planta%20grande%20PNG.png)|
-|_Star_|A power-up which makes you invencible|![](https://github.com/pauot16/my-photos/blob/main/Estrella%20grande%20PNG.png)|
+|Name|Description|Sprite||||
+|----|-----------|------|-|-|-|
+|_Mario_|Mario is the main character of the game who we control.|![](https://github.com/pauot16/my-photos/blob/main/Mario.png)|mario camina|![](https://github.com/pauot16/my-photos/blob/main/Mario_Se_Muere.png)|![](https://github.com/pauot16/my-photos/blob/main/Mario_Salta.png)|
+|_Mushroom_|A power-up that makes you grow|![](https://github.com/pauot16/my-photos/blob/main/Seta_SI.png)|![](https://github.com/pauot16/my-photos/blob/main/Mario_G.png)|mario corre|![](https://github.com/pauot16/my-photos/blob/main/Mario_G_Salta.png)|
+|_Fire plant_|A power-up that makes you throw fire balls|![](https://github.com/pauot16/my-photos/blob/main/Planta_SI.png)|![](https://github.com/pauot16/my-photos/blob/main/Mario_Fuego.png)|mario corre|![](https://github.com/pauot16/my-photos/blob/main/Mario_Fuego_Salta.png)|
+|_Star_|A power-up which makes you invencible|![](https://github.com/pauot16/my-photos/blob/main/Estrella_SI.png)|![](https://github.com/pauot16/my-photos/blob/main/Mario_Estrella.png)|mario p corre|![](https://github.com/pauot16/my-photos/blob/main/Mario_Estrella_Salta.png)|
+||||![](https://github.com/pauot16/my-photos/blob/main/Mario_G_Estrella.png)|mario corre|![](https://github.com/pauot16/my-photos/blob/main/Mario_G_Estrella_Salta.png)|
+|_Goomba_|Gomba is one of Bowser's soldier|![](https://github.com/pauot16/my-photos/blob/main/Goomba_SI.png)|goomba camina|![](https://github.com/pauot16/my-photos/blob/main/Goomba%20Muerto.png)|
+|_Spicky rock_|Another Bowser's soldier|![](https://github.com/pauot16/my-photos/blob/main/Roca_Dormida.png)|![](https://github.com/pauot16/my-photos/blob/main/Roca_Baja.png)|
+|_Bill the Bullet_|Another Bowser's soldier|![](https://github.com/pauot16/my-photos/blob/main/Bill_Bala.png)|![](https://github.com/pauot16/my-photos/blob/main/Ca%C3%B1%C3%B3n_.png)|
 
 
 
@@ -28,6 +23,5 @@ Mario is the main character of the game who we control.
 ![](https://github.com/pauot16/my-photos/blob/main/Mario%20Tales%20Source%20Recortado.png)
 
 ## Credits
-Mario sprites made by Mario Inc., \
 Tileset downloaded from https://bibbob.gumroad.com/l/SuperMarioBrosNES-PixelTilesMap \
-The other sprites made by us
+The character sprites made by us
