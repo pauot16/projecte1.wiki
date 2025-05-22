@@ -7,7 +7,7 @@ The concept art of Super Mario Bros for the NES reflects the game’s early deve
 
 |Name|Description|Sprite||||
 |----|-----------|------|-|-|-|
-|_Marinao_|Mariano is the main character of the game who we control.|![](https://github.com/pauot16/my-photos/blob/main/Mario.png)|mario camina|![](https://github.com/pauot16/my-photos/blob/main/Mario_Se_Muere.png)|![](https://github.com/pauot16/my-photos/blob/main/Mario_Salta.png)|
+|_Mariano_|Mariano is the main character of the game who we control.|![](https://github.com/pauot16/my-photos/blob/main/Mario.png)|mario camina|![](https://github.com/pauot16/my-photos/blob/main/Mario_Se_Muere.png)|![](https://github.com/pauot16/my-photos/blob/main/Mario_Salta.png)|
 |_Mushroom_|A power-up that makes you grow|![](https://github.com/pauot16/my-photos/blob/main/Seta_SI.png)|![](https://github.com/pauot16/my-photos/blob/main/Mario_G.png)|mario corre|![](https://github.com/pauot16/my-photos/blob/main/Mario_G_Salta.png)|
 |_Fire plant_|A power-up that makes you throw fire balls|![](https://github.com/pauot16/my-photos/blob/main/Planta_SI.png)|![](https://github.com/pauot16/my-photos/blob/main/Mario_Fuego.png)|mario corre|![](https://github.com/pauot16/my-photos/blob/main/Mario_Fuego_Salta.png)|
 |_Star_|A power-up which makes you invencible|![](https://github.com/pauot16/my-photos/blob/main/Estrella_SI.png)|![](https://github.com/pauot16/my-photos/blob/main/Mario_Estrella.png)|mario p corre|![](https://github.com/pauot16/my-photos/blob/main/Mario_Estrella_Salta.png)|
