@@ -32,5 +32,10 @@ Super Mario Bros. (NES) is a side-scrolling platformer where players control Mar
 
 ![](https://www.atari2600land.com/smb1/smassmb2.jpg)
 
-# Our Controls
+# Mariano's Controls
+_Move left_ → A \
+_Move right_ → D \
+_Jump_ → W \
+_Shield_ → Space bar
+
 
