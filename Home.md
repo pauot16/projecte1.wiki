@@ -1,14 +1,14 @@
 # Jamogames Project 1: Super Mariano Bros
-//jamogames logo
+![](https://github.com/pauot16/my-photos/blob/main/Jamogames_Logo.png)
 
 # Game Title
-//logo
+![](https://github.com/pauot16/my-photos/blob/main/Super_Mariano_Bros._Logo.svg.jpg)
 
 __Super Mariano Bros Logo__
 
 # Game Description
 
-Super Mario Bros is an horizontal 2D Platform where you control the displacement of the character but with the inconvenient that once the camera scrolls right you won't be able to go back in the level. In Mario's adventure you will have to save the princess Peach from Bowser's hands facing enemies, obstacles, and hidden secrets. The gameplay is iconic, featuring power-ups like the Super Mushroom, Fire Flower, and Starman, which help Mario defeat enemies and progress through the levels. 
+Super Mariano Bros is an horizontal 2D Platform game where you control the displacement of the character but with the inconvenient that once the camera scrolls right you won't be able to go back in the level. In Mariano's adventure you will have to complete the level facing enemies, obstacles, and hidden secrets. The gameplay is iconic, featuring power-ups like the Super Mushroom, Fire Flower, and Starman, which help Mariano defeat enemies and progress through the levels. 
 
 # Members
 
