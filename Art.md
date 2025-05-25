@@ -7,13 +7,12 @@ The concept art of Super Mario Bros for the NES reflects the game’s early deve
 
 |Name|Description|Sprite||||
 |----|-----------|------|-|-|-|
-|_Mariano_|Mariano is the main character of the game who we control.|![](https://github.com/pauot16/my-photos/blob/main/Mario.png)|mario camina|![](https://github.com/pauot16/my-photos/blob/main/Mario_Se_Muere.png)|![](https://github.com/pauot16/my-photos/blob/main/Mario_Salta.png)|
-|_Mushroom_|A power-up that makes you grow|![](https://github.com/pauot16/my-photos/blob/main/Seta_SI.png)|![](https://github.com/pauot16/my-photos/blob/main/Mario_G.png)|mario corre|![](https://github.com/pauot16/my-photos/blob/main/Mario_G_Salta.png)|
-|_Fire plant_|A power-up that makes you throw fire balls|![](https://github.com/pauot16/my-photos/blob/main/Planta_SI.png)|![](https://github.com/pauot16/my-photos/blob/main/Mario_Fuego.png)|mario corre|![](https://github.com/pauot16/my-photos/blob/main/Mario_Fuego_Salta.png)|
-|_Star_|A power-up which makes you invencible|![](https://github.com/pauot16/my-photos/blob/main/Estrella_SI.png)|![](https://github.com/pauot16/my-photos/blob/main/Mario_Estrella.png)|mario p corre|![](https://github.com/pauot16/my-photos/blob/main/Mario_Estrella_Salta.png)|
-||||![](https://github.com/pauot16/my-photos/blob/main/Mario_G_Estrella.png)|mario corre|![](https://github.com/pauot16/my-photos/blob/main/Mario_G_Estrella_Salta.png)|
-|_Goomba_|Gomba is one of Bowser's soldier|![](https://github.com/pauot16/my-photos/blob/main/Goomba_SI.png)|goomba camina|![](https://github.com/pauot16/my-photos/blob/main/Goomba%20Muerto.png)|
-|_Spicky rock_|Another Bowser's soldier|![](https://github.com/pauot16/my-photos/blob/main/Roca_Dormida.png)|![](https://github.com/pauot16/my-photos/blob/main/Roca_Baja.png)|
+|_Mariano_|Mariano is the main character of the game who we control.|![](https://github.com/pauot16/my-photos/blob/main/Mario.png)|![](https://github.com/pauot16/my-photos/blob/main/Mario_Corre.gif)|![](https://github.com/pauot16/my-photos/blob/main/Mario_Se_Muere.png)|![](https://github.com/pauot16/my-photos/blob/main/Mario_Salta.png)|
+|_Mushroom_|A power-up that makes you grow|![](https://github.com/pauot16/my-photos/blob/main/Seta_SI.png)|![](https://github.com/pauot16/my-photos/blob/main/Mario_G.png)|![](https://github.com/pauot16/my-photos/blob/main/Mario_G_Corre.gif)|![](https://github.com/pauot16/my-photos/blob/main/Mario_G_Salta.png)|
+|_Fire plant_|A power-up that makes you throw fire balls|![](https://github.com/pauot16/my-photos/blob/main/Planta_SI.png)|![](https://github.com/pauot16/my-photos/blob/main/Mario_Fuego.png)|![](https://github.com/pauot16/my-photos/blob/main/Mario_Fuego_Corre.gif)|![](https://github.com/pauot16/my-photos/blob/main/Mario_Fuego_Salta.png)|
+|_Star_|A power-up which makes you invencible|![](https://github.com/pauot16/my-photos/blob/main/Estrella_SI.png)|![](https://github.com/pauot16/my-photos/blob/main/Mario_Estrella.png)|![](https://github.com/pauot16/my-photos/blob/main/Mario_Estrella_Corre.gif)|![](https://github.com/pauot16/my-photos/blob/main/Mario_Estrella_Salta.png)|
+||||![](https://github.com/pauot16/my-photos/blob/main/Mario_G_Estrella.png)|![](https://github.com/pauot16/my-photos/blob/main/Mario_G_Estrella_Corre.gif)|![](https://github.com/pauot16/my-photos/blob/main/Mario_G_Estrella_Salta.png)|
+|_Goomba_|Gomba is one of Bowser's soldier|![](https://github.com/pauot16/my-photos/blob/main/Goomba_SI.png)|![](https://github.com/pauot16/my-photos/blob/main/Goomba_Camina_Animacio%CC%81n.gif)|![](https://github.com/pauot16/my-photos/blob/main/Goomba%20Muerto.png)|
 |_Bill the Bullet_|Another Bowser's soldier|![](https://github.com/pauot16/my-photos/blob/main/Bill_Bala.png)|![](https://github.com/pauot16/my-photos/blob/main/Ca%C3%B1%C3%B3n_.png)|
 
 
